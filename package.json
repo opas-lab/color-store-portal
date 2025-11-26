@@ -1,0 +1,30 @@
+{
+  "name": "store-portal",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build:test": "vue-tsc --noEmit && vite build --mode test",
+    "build:pro": "vue-tsc --noEmit && vite build --mode production",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vue/cli-plugin-typescript": "^5.0.8",
+    "axios": "^1.10.0",
+    "element-plus": "^2.10.3",
+    "pinia": "^3.0.3",
+    "sass": "^1.89.2",
+    "sass-loader": "^16.0.5",
+    "vue": "^3.5.17",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.10",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/tsconfig": "^0.7.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.0.13",
+    "vue-tsc": "^2.2.10"
+  }
+}
